@@ -29,7 +29,7 @@ export function ProjectCard({ project, index = 0 }: { project: Project; index?: 
         <p className="hidden text-sm uppercase tracking-[0.18em] text-white/45 md:block">{project.role.split(",")[0]}</p>
         <div className="flex items-center gap-5">
           <p className="text-sm uppercase tracking-[0.18em] text-white/45">{project.year}</p>
-          <span className="grid size-12 shrink-0 place-items-center rounded-full border border-white/15 text-white transition group-hover:bg-[#455ce9] group-hover:text-white">
+          <span className="grid size-12 shrink-0 place-items-center rounded-full border border-white/15 text-white transition group-hover:bg-[#ff7a2f] group-hover:text-white">
             <ArrowUpRight size={20} />
           </span>
         </div>

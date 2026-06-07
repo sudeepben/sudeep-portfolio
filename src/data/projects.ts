@@ -1,4 +1,4 @@
-export type ProjectCategory = "Product" | "Brand" | "Experiment" | "System";
+export type ProjectCategory = "AI / NLP" | "Research" | "Data Analytics" | "Virtual Internship";
 
 export type Project = {
   slug: string;
@@ -22,125 +22,148 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "signal-dashboard",
-    title: "Signal Dashboard",
+    slug: "rare",
+    title: "RARE",
     description:
-      "A data-rich analytics surface for tracking product health, retention signals, and launch metrics.",
-    category: "Product",
-    tech: ["Next.js", "TypeScript", "Tailwind", "Recharts"],
+      "AI chatbot that answers renter rights questions for Colorado international students using legal PDFs.",
+    category: "AI / NLP",
+    tech: ["Python", "LangChain", "RAG", "FAISS", "Streamlit"],
     year: "2026",
-    role: "Frontend architecture, UI design, implementation",
-    image: "Gradient dashboard preview",
-    accent: "#69e8ff",
+    role: "AI chatbot design, retrieval pipeline, Streamlit interface",
+    image: "RARE legal assistant",
+    accent: "#ff7a2f",
     links: {
-      github: "https://github.com/your-username/signal-dashboard",
-      live: "https://example.com"
+      github: "https://github.com/your-username/rare"
     },
     problem:
-      "Teams had product data spread across tools, making it hard to spot meaningful changes quickly.",
+      "Colorado international students needed a simpler way to find reliable renter rights answers from dense legal PDFs.",
     solution:
-      "I designed a dense but calm dashboard that prioritizes scanability, comparison, and drill-down actions.",
+      "Built using LangChain and Mistral LLM with semantic search via FAISS for context-aware responses. Developed an interactive Streamlit UI and applied RAG to ensure accurate, grounded answers.",
     features: [
-      "Responsive metric panels",
-      "Saved filter states",
-      "Accessible chart summaries",
-      "Keyboard-friendly table navigation"
+      "Legal PDF ingestion",
+      "Semantic retrieval with FAISS",
+      "RAG-based answer grounding",
+      "Streamlit chatbot interface"
     ],
     results: [
-      "Reduced weekly reporting prep time",
-      "Improved team visibility around launch impact",
-      "Created a reusable analytics component kit"
+      "Delivered clearer renter-rights answers",
+      "Reduced friction for international students",
+      "Created a grounded chatbot workflow for legal context"
     ]
   },
   {
-    slug: "northstar-studio",
-    title: "Northstar Studio",
+    slug: "sentiment-analysis",
+    title: "Sentiment Analysis",
     description:
-      "A cinematic portfolio and booking site for a small creative studio with high-touch visual direction.",
-    category: "Brand",
-    tech: ["Next.js", "Framer Motion", "GSAP", "Lenis"],
-    year: "2025",
-    role: "Creative direction, motion, frontend build",
-    image: "Editorial studio preview",
-    accent: "#ff7a45",
-    links: {
-      github: "https://github.com/your-username/northstar-studio",
-      live: "https://example.com"
-    },
-    problem:
-      "The studio needed a memorable web presence that felt premium without sacrificing performance.",
-    solution:
-      "I built a fast, editorial site with full-screen opening moments, smooth reveal choreography, and focused conversion paths.",
-    features: [
-      "Cinematic landing sequence",
-      "Animated case study grid",
-      "Progressive image placeholder system",
-      "Reduced-motion fallbacks"
-    ],
-    results: [
-      "Improved perceived brand quality",
-      "Made inquiry paths easier to find",
-      "Kept the site deployable on a free static hosting path"
-    ]
-  },
-  {
-    slug: "orbit-components",
-    title: "Orbit Components",
-    description:
-      "A compact design system starter with reusable controls, layout primitives, and interaction states.",
-    category: "System",
-    tech: ["React", "TypeScript", "Storybook", "Tailwind"],
-    year: "2025",
-    role: "Component design, accessibility, documentation",
-    image: "Component grid preview",
-    accent: "#b9ff66",
-    links: {
-      github: "https://github.com/your-username/orbit-components"
-    },
-    problem:
-      "Product teams were repeatedly rebuilding basic interface patterns with inconsistent spacing and behavior.",
-    solution:
-      "I defined a lean component library with accessible defaults, predictable variants, and practical docs.",
-    features: [
-      "Button, input, card, modal, and navigation primitives",
-      "Typed variant APIs",
-      "Focus and hover state coverage",
-      "Usage notes for designers and engineers"
-    ],
-    results: [
-      "Faster prototype assembly",
-      "More consistent UI behavior",
-      "Clearer handoff between design and engineering"
-    ]
-  },
-  {
-    slug: "kinetic-playground",
-    title: "Kinetic Playground",
-    description:
-      "A motion experiment exploring scroll physics, magnetic buttons, and tactile page transitions.",
-    category: "Experiment",
-    tech: ["GSAP", "Framer Motion", "Lenis", "CSS"],
+      "Hybrid deep learning model analyzing public sentiment on India's Agnipath Scheme with 84% accuracy.",
+    category: "Research",
+    tech: ["Python", "Deep Learning", "NLP", "BiLSTM", "XGBoost"],
     year: "2024",
-    role: "Interaction design and prototype engineering",
-    image: "Motion experiment preview",
-    accent: "#f0f4ff",
+    role: "Research, modeling, evaluation, paper co-author",
+    image: "Sentiment research model",
+    accent: "#ff7a2f",
+    links: {
+      live: "https://example.com/read-paper"
+    },
+    problem:
+      "Public sentiment around the Agnipath Scheme needed a structured, data-driven analysis using social media data.",
+    solution:
+      "Developed a BiLSTM-CNN and XGBoost ensemble to analyze Twitter data. Research findings were presented at ADCIS 2024 International Conference.",
+    features: [
+      "X/Twitter data processing",
+      "Hybrid BiLSTM-CNN model",
+      "XGBoost ensemble layer",
+      "Conference-ready research findings"
+    ],
+    results: [
+      "Achieved 84% sentiment classification accuracy",
+      "Presented at ADCIS 2024",
+      "Published through Springer proceedings"
+    ]
+  },
+  {
+    slug: "newslens-ai",
+    title: "NewsLens AI",
+    description:
+      "AI-powered news aggregation and analysis platform for smarter, bias-aware news consumption.",
+    category: "AI / NLP",
+    tech: ["AI", "NLP", "Python", "News Analytics"],
+    year: "2025",
+    role: "AI workflow, summarization, analysis platform",
+    image: "NewsLens AI",
+    accent: "#ff7a2f",
     links: {
       live: "https://example.com"
     },
     problem:
-      "Static portfolio sections can feel forgettable, especially when showcasing interaction-heavy frontend work.",
+      "News readers need better context, summarization, and bias-aware signals while consuming large volumes of articles.",
     solution:
-      "I prototyped a scroll-led experience where the interface responds gently to pointer movement and viewport progress.",
+      "Built an intelligent news platform that leverages AI to aggregate, summarize, and analyze news articles, helping users stay informed with reduced bias and enhanced context.",
+    features: ["News aggregation", "AI summarization", "Context enrichment", "Bias-aware analysis"],
+    results: [
+      "Improved news discovery",
+      "Reduced information overload",
+      "Created a smarter news analysis workflow"
+    ]
+  },
+  {
+    slug: "air-quality-analysis",
+    title: "Air Quality Analysis",
+    description:
+      "Data-driven analysis of air quality patterns to identify pollution trends and environmental insights.",
+    category: "Data Analytics",
+    tech: ["Python", "Data Analysis", "Visualization", "Environmental Data"],
+    year: "2024",
+    role: "Data analysis, visualization, statistical insight generation",
+    image: "Air quality trends",
+    accent: "#ff7a2f",
+    links: {
+      live: "https://example.com"
+    },
+    problem:
+      "Air quality data needed to be explored for patterns, seasonal trends, and pollution indicators.",
+    solution:
+      "Analyzed air quality datasets to uncover pollution patterns, seasonal trends, and key contributing factors. Applied data visualization and statistical methods to present actionable environmental insights.",
     features: [
-      "Magnetic call-to-action buttons",
-      "Scroll-triggered project reveals",
-      "Soft page transition shell",
-      "Motion preferences respected"
+      "Pollution pattern analysis",
+      "Seasonal trend exploration",
+      "Environmental data visualization",
+      "Statistical summaries"
     ],
     results: [
-      "Established reusable animation utilities",
-      "Validated tasteful motion patterns for portfolio storytelling",
-      "Kept animation work independent from content data"
+      "Identified environmental insights",
+      "Presented actionable air-quality trends",
+      "Built a reusable analysis workflow"
+    ]
+  },
+  {
+    slug: "kpmg-au-data-analytics",
+    title: "KPMG AU Data Analytics Virtual Internship",
+    description:
+      "Completed a KPMG AU Data Analytics job simulation on Forage, focused on customer targeting, data quality assessment, analysis, and dashboard development.",
+    category: "Virtual Internship",
+    tech: ["Excel", "Data Analysis", "Dashboarding", "Data Visualization", "Customer Segmentation"],
+    year: "2024",
+    role: "Data quality assessment, segmentation, dashboard development",
+    image: "KPMG AU analytics",
+    accent: "#ff7a2f",
+    links: {
+      live: "https://example.com"
+    },
+    problem:
+      "Customer data needed to be assessed and analyzed to identify high-value customer segments and support business recommendations.",
+    solution:
+      "Assessed data quality and completeness, analyzed customer data based on demographics and attributes, and developed dashboards to communicate insights.",
+    features: [
+      "Customer segmentation",
+      "Data quality assessment",
+      "Dashboard development",
+      "Recommendation framing"
+    ],
+    results: [
+      "Strengthened data analytics skills",
+      "Practiced business problem-solving",
+      "Presented data-driven recommendations"
     ]
   }
 ];

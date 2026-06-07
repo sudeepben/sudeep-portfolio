@@ -5,6 +5,24 @@
 :root {
   color-scheme: dark;
   background: #08090d;
+  --page-bg: #08090d;
+  --page-fg: #ffffff;
+  --muted-fg: rgba(255, 255, 255, 0.62);
+  --panel-bg: rgba(255, 255, 255, 0.035);
+  --line: rgba(255, 255, 255, 0.15);
+  --stage-bg: #9da3a3;
+  --accent: #ff7a2f;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --page-bg: #f7f3ee;
+  --page-fg: #17191f;
+  --muted-fg: rgba(23, 25, 31, 0.64);
+  --panel-bg: rgba(23, 25, 31, 0.035);
+  --line: rgba(23, 25, 31, 0.14);
+  --stage-bg: #d7d9d5;
+  --accent: #ef6b22;
 }
 
 * {
@@ -19,8 +37,8 @@ body {
   margin: 0;
   background:
     radial-gradient(circle at 50% -10%, rgba(255, 255, 255, 0.08), transparent 28rem),
-    #08090d;
-  color: #e8ebf0;
+    var(--page-bg);
+  color: var(--page-fg);
   font-weight: 450;
   letter-spacing: -0.015em;
 }
@@ -33,6 +51,16 @@ body {
 a,
 button {
   transition-duration: 180ms;
+}
+
+a:hover,
+button:hover {
+  text-shadow: 0 0 20px rgba(255, 122, 47, 0.16);
+}
+
+button:active,
+a:active {
+  transform: translateY(1px) scale(0.99);
 }
 
 .grain {
@@ -49,8 +77,56 @@ button {
 }
 
 .marquee-track {
-  animation: marquee 15s linear infinite;
+  animation: marquee 34s linear infinite;
   will-change: transform;
+}
+
+[data-theme="light"] .bg-ink {
+  background-color: var(--page-bg) !important;
+}
+
+[data-theme="light"] .text-white {
+  color: var(--page-fg) !important;
+}
+
+[data-theme="light"] [class*="text-white/"] {
+  color: var(--muted-fg) !important;
+}
+
+[data-theme="light"] [class*="border-white/"] {
+  border-color: var(--line) !important;
+}
+
+[data-theme="light"] [class*="bg-white/"] {
+  background-color: var(--panel-bg) !important;
+}
+
+[data-theme="light"] .hero-stage,
+[data-theme="light"] .hero-stage > div:first-child {
+  background-color: var(--stage-bg) !important;
+}
+
+[data-theme="light"] header a,
+[data-theme="light"] header button {
+  color: #17191f !important;
+  border-color: rgba(23, 25, 31, 0.35) !important;
+}
+
+[data-theme="light"] header .brand-text {
+  background-color: transparent;
+  color: #17191f !important;
+}
+
+[data-theme="light"] header .brand-text span {
+  color: #17191f !important;
+}
+
+[data-theme="light"] header .brand-orbit {
+  border-color: rgba(23, 25, 31, 0.42) !important;
+}
+
+[data-theme="light"] header .brand-dot {
+  background-color: #17191f !important;
 }
 
 .hero-stage,

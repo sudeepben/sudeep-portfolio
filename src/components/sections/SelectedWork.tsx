@@ -9,8 +9,10 @@ export function SelectedWork() {
       <div className="mx-auto max-w-[92rem]">
         <SectionReveal className="mb-10 flex flex-col gap-5 border-b border-white/15 pb-8 md:flex-row md:items-end md:justify-between">
           <div>
-            <p className="text-sm uppercase tracking-[0.28em] text-white/45">Recent work</p>
-            <h2 className="mt-4 font-display text-[clamp(3rem,7vw,8rem)] font-medium leading-none tracking-[-0.05em] text-white">Selected cases</h2>
+            <p className="text-sm uppercase tracking-[0.28em] text-white/45">Problems I&apos;ve solved</p>
+            <h2 className="mt-4 max-w-4xl font-display text-[clamp(3rem,7vw,8rem)] font-medium leading-none tracking-[-0.05em] text-white">
+              Each project started with a question.
+            </h2>
           </div>
           <Link href="/projects" className="w-fit rounded-full border border-white/15 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white hover:text-ink">
             View all projects

@@ -14,7 +14,7 @@ export default function ProjectsPage() {
       <section className="min-h-[72vh] bg-ink px-6 pb-16 pt-36 text-white md:px-8 md:pb-20 md:pt-44">
         <SectionReveal className="mx-auto max-w-[92rem]">
           <p className="text-base text-white/45">Projects</p>
-          <h1 className="mt-6 max-w-6xl font-display text-[clamp(5rem,14vw,14rem)] font-medium leading-[0.82] tracking-[-0.075em] text-white">
+          <h1 className="mt-6 max-w-5xl font-display text-[clamp(3.6rem,8.5vw,8.5rem)] font-medium leading-[0.9] tracking-[-0.06em] text-white">
             Work that carries motion.
           </h1>
           <p className="mt-8 max-w-2xl text-xl leading-8 text-white/62">

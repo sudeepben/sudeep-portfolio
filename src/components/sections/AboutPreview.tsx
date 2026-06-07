@@ -8,11 +8,12 @@ export function AboutPreview() {
       <div className="mx-auto grid max-w-[92rem] gap-14 md:grid-cols-[1.15fr_0.85fr] md:items-start">
         <SectionReveal>
           <h2 className="max-w-5xl font-display text-[clamp(2.6rem,5.5vw,6.4rem)] font-medium leading-[1.04] tracking-[-0.04em] text-white">
-            Helping brands and founders stand out in the digital era. Together we set a new visual status quo.
+            {profile.tagline}
           </h2>
         </SectionReveal>
         <SectionReveal className="space-y-8">
           <p className="max-w-md text-xl leading-8 text-white/62">{profile.bio}</p>
+          <p className="max-w-md text-xl leading-8 text-white/62">{profile.story}</p>
           <Link href="/about" className="mt-8 inline-flex rounded-full border border-white/15 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white hover:text-ink">
             More about me
           </Link>

@@ -2,6 +2,7 @@ import { ArrowUpRight, Mail } from "lucide-react";
 import Link from "next/link";
 import { MagneticLink } from "@/components/MagneticLink";
 import { SectionReveal } from "@/components/SectionReveal";
+import { SocialIcon } from "@/components/SocialIcon";
 import { profile } from "@/data/profile";
 
 export function Connect() {
@@ -19,7 +20,7 @@ export function Connect() {
             <p className="text-lg leading-8 text-white/62">
               Have a product idea, portfolio refresh, or motion-heavy web experience in mind? Send the brief and I&apos;ll reply.
             </p>
-            <MagneticLink href={`mailto:${profile.email}`} className="inline-flex size-44 items-center justify-center rounded-full bg-[#455ce9] text-center font-bold text-white hover:scale-105">
+            <MagneticLink href={`mailto:${profile.email}`} className="inline-flex size-44 items-center justify-center rounded-full bg-[#ff7a2f] text-center font-bold text-white shadow-[0_24px_80px_rgba(255,122,47,0.22)] hover:scale-105">
               <Mail size={19} />
               Get in touch
             </MagneticLink>
@@ -30,6 +31,7 @@ export function Connect() {
               </Link>
               {profile.socials.map((social) => (
                 <Link key={social.label} href={social.href} className="inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-3 text-sm text-white/75 transition hover:bg-white hover:text-ink">
+                  <SocialIcon label={social.label} size={16} />
                   {social.label}
                   <ArrowUpRight size={14} />
                 </Link>

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { MagneticLink } from "@/components/MagneticLink";
 import { SectionReveal } from "@/components/SectionReveal";
+import { SocialIcon } from "@/components/SocialIcon";
 import { profile } from "@/data/profile";
 
 export const metadata: Metadata = {
@@ -48,11 +49,14 @@ export default function ContactPage() {
       </section>
 
       <section className="bg-ink px-6 pb-24 text-white md:px-8 md:pb-32">
-        <div className="mx-auto grid max-w-[92rem] gap-4 md:grid-cols-4">
+        <div className="mx-auto grid max-w-[92rem] gap-4 md:grid-cols-5">
           {profile.socials.map((social) => (
             <Link key={social.label} href={social.href} className="group rounded-[8px] border border-white/12 bg-white/[0.035] p-6 transition hover:border-acid">
               <div className="flex items-center justify-between">
-                <span className="text-xl font-bold text-white">{social.label}</span>
+                <span className="flex items-center gap-3 text-xl font-bold text-white">
+                  <SocialIcon label={social.label} />
+                  {social.label}
+                </span>
                 <ArrowUpRight className="transition group-hover:-translate-y-1 group-hover:translate-x-1" />
               </div>
               <p className="mt-8 break-words text-sm text-white/45">{social.href.replace("https://", "")}</p>
