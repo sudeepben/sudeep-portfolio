@@ -14,7 +14,7 @@ export type ExperienceItem = {
 export const profile = {
   name: "Benarjee Sudeep Sampath Pyla",
   marqueeName: "Benarjee Sudeep Sampath Pyla",
-  portrait: "/assets/sudeep-cutout.png",
+  portrait: "/assets/sudeep-hero-cutout.png",
   firstName: "Benarjee Sudeep Sampath",
   lastName: "Pyla",
   initials: "BP",
